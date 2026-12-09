@@ -1,23 +1,23 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: Matthew Bernhardt
+position: Senior Software Engineer
+affiliation: MIT Libraries
+affiliation_link: https://libraries.mit.edu/
+# email: yourname (at) example.edu
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Matthew Bernhardt, software engineer
+description: Matthew Bernhardt is a software engineer who currently works for the MIT Libraries.
+canonical: https://matt-bernhardt.github.io/resume/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
-cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+# google_scholar: https://scholar.google.com/
+# cv_link: assets/files/curriculum_vitae.pdf
+github_link: https://github.com/matt-bernhardt/
+linkedin: https://www.linkedin.com/in/morphosis7/
+# twitter: https://twitter.com/
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
@@ -27,7 +27,7 @@ favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
 # You may use this option to disable the footnote, "Powered by Jekyll and Minimal Light theme."
-enable_footnote: true
+enable_footnote: false
 
 # Auto Dark Mode
 # You may use this option to disable the automatic dark theme.
@@ -35,7 +35,7 @@ auto_dark_mode: true
 
 # Font
 # You may use this option to choose between Serif and Sans Serif fonts.
-font: "Serif" # or "Sans Serif"
+font: "Sans Serif" # or "Serif"
 
 # Google Analytics ID
 # Uncomment the line below and fill in your Google Analytics 4 measurement ID (G-XXXXXXXXXX) to enable it.

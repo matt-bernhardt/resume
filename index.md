@@ -2,22 +2,41 @@
 layout: homepage
 ---
 
-## About Me
+## About me
 
-I am a Ph.D. student at ...
+I am a software engineer / technologist who is motivated by building the
+applications which others around me then use to do great things. I enjoy the
+process of coming to terms with complex ecosystems and figuring out what can be
+built out of the component pieces.
 
-## Research Interests
+## Professional goals
 
-- **Computer Vision:** image recognition, image generation, video captioning
-- **Machine Learning:** meta-learning, incremental learning, transfer learning
+- To collaborate with a talented group of colleagues as we respond to the very
+ambitious set of challenges laid out by MIT Libraries' leadership;
+- To help the students, staff, and faculty of MIT pursue their goals by
+providing an ecosystem of applications that enable discovery of materials, the
+ability to publish web content, and other library-related activites;
+- To contribute to a more diverse, equitable, and just world.
 
-## News
+## Experience
 
-- **[Feb. 2020]** Our paper about incremental learning is accepted to CVPR 2020.
-- **[Feb. 2020]** We will host the ACM Multimedia Asia 2020 conference in Singapore!
-- **[Sept. 2019]** Our paper about few-shot learning is accepted to NeurIPS 2019.
-- **[Mar. 2019]** Our paper about few-shot learning is accepted to CVPR 2019.
+- **Senior Web Developer** and Web Developer; MIT Libraries,
+  Massachusetts Institute of Technology
+
+  _November 2012 - Present_
+
+- **Webmaster and Digital Fabrication Coordinator**; Knowlton School of
+  Architecture, The Ohio State University
+
+  _October 2005 - October 2012_
+
+- **Instructor**; Knowlton School of Architecture, The Ohio State University
+
+  _Occastional quarters, 2005 - 2012_
+
+- **Systems Analyst - Student Computing**; Knowlton School of Architecture,
+  The Ohio State University
+
+  _February 1999 - September 2005_
 
 {% include_relative _includes/publications.md %}
-
-{% include_relative _includes/service.md %}
