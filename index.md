@@ -39,4 +39,6 @@ ability to publish web content, and other library-related activites;
 
   _February 1999 - September 2005_
 
-{% include_relative _includes/presentations.md %}
+{::nomarkdown}
+{% include_relative _includes/presentations.html %}
+{:/nomarkdown}
