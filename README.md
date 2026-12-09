@@ -27,7 +27,6 @@
 |   ├── minimal-light-presentations.scss      # the styles of the publication list
 |   └── minimal-light-variables.scss          # the color variables and the dark-mode switch shared by the stylesheets
 ├── assets                                    # static files (CSS, JavaScript, images, and PDFs)
-├── html_source_file                          # compiled HTML files
 ├── .gitignore                                # this file specifies intentionally untracked files that Git should ignore
 ├── CNAME                                     # the custom domain, used by the GitHub Pages service
 ├── Gemfile                                   # the file that lists the required Ruby gems
@@ -86,10 +85,6 @@ bundle exec jekyll server
 ```
 
 View the live page at <http://localhost:4000>. You can find the generated HTML files in the `_site` folder.
-
-### Using the HTML Version
-
-The compiled HTML files are available in the `html_source_file` folder. If you don't like Jekyll, you may directly edit and use the HTML version.
 
 ## Customizing
 
