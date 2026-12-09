@@ -1,9 +1,9 @@
-<h2 id="publications" class="publications-heading">Publications</h2>
+<h2 id="presentations" class="presentations-heading">Presentations</h2>
 
-<div class="publications">
+<div class="presentations">
 <ol class="bibliography">
 
-{% for link in site.data.publications.main %}
+{% for link in site.data.presentations.main %}
 
 <li>
 <div class="pub-row">
