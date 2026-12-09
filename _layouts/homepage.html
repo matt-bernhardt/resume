@@ -42,20 +42,20 @@
       <header>
         
         {% if site.avatar %}
-        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
+        <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar"></a>
         {% endif %}
 
         <h1>{{ site.title }}</h1>
 
         {% if site.position %}
-        <position>{{ site.position }}</position>
+        <span class="position">{{ site.position }}</span>
         <br>
         {% endif %}
         {% if site.affiliation %}
         {% if site.affiliation_link %}
-        <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
+        <a href="{{ site.affiliation_link }}" rel="noopener"><span class="autocolor">{{ site.affiliation }}</span></a>
         {% else %}
-        <autocolor>{{ site.affiliation }}</autocolor>
+        <span class="autocolor">{{ site.affiliation }}</span>
         {% endif %}
         <br>
         {% endif %}
@@ -85,7 +85,7 @@
         {% endif %}
 
         {% if site.slideshare %}
-        <a href="{{ site.github_link }}">
+        <a href="{{ site.slideshare }}">
           <i class="fab fa-slideshare"></i>
         </a>
         {% endif %}
