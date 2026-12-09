@@ -1,14 +1,6 @@
-# The Minimal Light Theme
+# Matt's resume page
 
-[![LICENSE](https://img.shields.io/github/license/yaoyao-liu/minimal-light?style=flat-square&logo=creative-commons&color=EF9421)](LICENSE)
-
-\[[Demo the theme](https://minimal-light-theme.yliu.me/)\]  \[[简体中文](README_zh_Hans.md) | [繁體中文](README_zh_Hant.md) | [Deutsch](README_de.md)\]
-
-*This is the source code of my homepage. I built this website based on [minimal](https://github.com/orderedlist/minimal).*
-<br>
-*Feel free to use and share the source code anywhere you like.*
-
-**The latest version of my homepage is available here: <br><https://github.com/yaoyao-liu/yaoyaoliu-homepage>**
+*Matt is using this to experiment with Github pages while preparing for future instruction sessions.*
 
 ## Features
 
@@ -24,16 +16,15 @@
 ```
 .
 ├── _data
-|   └── publications.yml                      # the YAML file for publications
+|   └── presentations.yml                     # the YAML file for presentations
 ├── _includes
-|   ├── publications.md                       # the Markdown file for publications
-|   └── service.md                            # the Markdown file for services
+|   ├── presentations.md                      # the Markdown file for presentations
 ├── _layouts
 |   └── homepage.html                         # the HTML template for the homepage
 ├── _sass
 |   ├── minimal-light.scss                    # this file will be compiled into a CSS file to control the style of the page
 |   ├── minimal-light-no-dark-mode.scss       # this file is similar to minimal-light.scss, with the dark mode disabled
-|   ├── minimal-light-publications.scss       # the styles of the publication list
+|   ├── minimal-light-presentations.scss      # the styles of the publication list
 |   └── minimal-light-variables.scss          # the color variables and the dark-mode switch shared by the stylesheets
 ├── assets                                    # static files (CSS, JavaScript, images, and PDFs)
 ├── html_source_file                          # compiled HTML files
@@ -42,9 +33,6 @@
 ├── Gemfile                                   # the file that lists the required Ruby gems
 ├── LICENSE                                   # the license file
 ├── README.md                                 # the readme file (English)
-├── README_de.md                              # the readme file (German)
-├── README_zh_Hans.md                         # the readme file (Simplified Chinese)
-├── README_zh_Hant.md                         # the readme file (Traditional Chinese)
 ├── _config.yml                               # the Jekyll configuration file, including some options of the page
 └── index.md                                  # the content of the index page, written in Markdown
 ```
