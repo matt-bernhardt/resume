@@ -153,7 +153,7 @@ email {
 }
 
 // Text that follows the color of the body text, e.g., inside a link
-autocolor {
+.autocolor {
   color: $color-text;
 
   @include dark {
