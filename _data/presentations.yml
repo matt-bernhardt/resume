@@ -7,7 +7,7 @@ main:
     page: https://2025.code4lib.org/talks/a-search-intent-detection-api-or-what-if-we-tried-to-understand-incoming-keyword-searches-instead-of-just-throwing-the-words-at-a-search-engine-and-hoping
     image: ./assets/img/teaser_tacos.webp
 
-  - title: Reality Bytes: An overview of Virtual and Augmented Reality
+  - title: "Reality Bytes: An overview of Virtual and Augmented Reality"
     authors: Matthew Bernhardt
     conference_short: Informatics
     conference: Informatics brown bag series, 2017
