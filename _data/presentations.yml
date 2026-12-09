@@ -1,0 +1,22 @@
+main:
+
+  - title: A Search Intent Detection API
+    authors: Jeremy Prevost and Matthew Bernhardt
+    conference_short: Code4Lib
+    conference: Code4Lib 2025
+    page: https://2025.code4lib.org/talks/a-search-intent-detection-api-or-what-if-we-tried-to-understand-incoming-keyword-searches-instead-of-just-throwing-the-words-at-a-search-engine-and-hoping
+    image: ./assets/img/teaser_tacos.webp
+
+  - title: Reality Bytes: An overview of Virtual and Augmented Reality
+    authors: Matthew Bernhardt
+    conference_short: Informatics
+    conference: Informatics brown bag series, 2017
+    slides: https://www.slideshare.net/slideshow/reality-bytes-an-overview-of-virtual-and-augmented-reality/79333964
+    image: ./assets/img/teaser_reality.webp
+
+  - title: Digital Fabrication as a Library-Integrated Service
+    authors: Matthew Bernhardt
+    conference_short: Liberact
+    conference: Liberact 2014
+    slides: https://www.slideshare.net/slideshow/digital-fabrication-as-a-library-integrated-service/87076741
+    image: ./assets/img/teaser_fabrication.webp

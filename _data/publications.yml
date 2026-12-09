@@ -1,8 +1,0 @@
-main:
-
-  - title: A Search Intent Detection API
-    authors: Jeremy Prevost and Matthew Bernhardt
-    conference_short: Code4Lib
-    conference: Code4Lib 2025
-    page: https://2025.code4lib.org/talks/a-search-intent-detection-api-or-what-if-we-tried-to-understand-incoming-keyword-searches-instead-of-just-throwing-the-words-at-a-search-engine-and-hoping
-    image: ./assets/img/teaser_tacos.webp

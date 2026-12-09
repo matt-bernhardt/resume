@@ -13,11 +13,12 @@ canonical: https://matt-bernhardt.github.io/resume/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-# google_scholar: https://scholar.google.com/
-# cv_link: assets/files/curriculum_vitae.pdf
 github_link: https://github.com/matt-bernhardt/
 linkedin: https://www.linkedin.com/in/morphosis7/
-# twitter: https://twitter.com/
+bluesky: https://bsky.app/profile/morphosis7.bsky.social
+slideshare: https://www.slideshare.net/morphosis7
+orcid: https://orcid.org/0000-0001-8446-8679
+# cv_link: assets/files/curriculum_vitae.pdf
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
@@ -56,3 +57,5 @@ exclude:
   - LICENSE
   - minimal-light.gemspec
   - html_source_file/
+
+# 638 x 375

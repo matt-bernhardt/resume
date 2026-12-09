@@ -19,7 +19,7 @@
     <script src="./assets/js/favicon-switcher.js" defer></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.8.6/css/academicons.min.css" integrity="sha256-uFVgMKfistnJAfoCUQigIl+JfUaP47GrRKjf6CTPVmw=" crossorigin="anonymous">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,10 +30,10 @@
     {% endif %}
     {% if site.auto_dark_mode %}
     <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="stylesheet" href="./assets/css/publications.css">
+    <link rel="stylesheet" href="./assets/css/presentations.css">
     {% else %}
     <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
-    <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
+    <link rel="stylesheet" href="./assets/css/presentations-no-dark-mode.css">
     {% endif %}
 
   </head>
@@ -66,9 +66,15 @@
         <br>
         <br>
         <div class="social-icons">
-        {% if site.google_scholar %}
-        <a href="{{ site.google_scholar }}">
-          <i class="ai ai-google-scholar"></i>
+        {% if site.github_link %}
+        <a href="{{ site.github_link }}">
+          <i class="fab fa-github"></i>
+        </a>
+        {% endif %}
+
+        {% if site.orcid %}
+        <a href="{{ site.orcid }}">
+          <i class="ai ai-orcid"></i>
         </a>  
         {% endif %}
 
@@ -78,9 +84,9 @@
         </a>
         {% endif %}
 
-        {% if site.github_link %}
+        {% if site.slideshare %}
         <a href="{{ site.github_link }}">
-          <i class="fab fa-github"></i>
+          <i class="fab fa-slideshare"></i>
         </a>
         {% endif %}
 
@@ -90,9 +96,9 @@
         </a>
         {% endif %}
 
-        {% if site.twitter %}
-        <a href="{{ site.twitter }}">
-          <i class="fab fa-x-twitter"></i>
+        {% if site.bluesky %}
+        <a href="{{ site.bluesky }}">
+          <i class="fab fa-bluesky"></i>
         </a>
         {% endif %}
         </div>
